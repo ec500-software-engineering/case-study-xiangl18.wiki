@@ -38,17 +38,17 @@ b.	What parts of the software are asynchronous (if any)?
 When using the flutter, you can use library in dart to program asynchronously in case there is a program block. For example, we can use the future object or use await and async to implement asynchrony.  
 c.	Please make diagrams as appropriate for your explanation  
 
-<div align="center"><img src="./docs/diagram.png" width="70%"/></div>  
+<div align="center"><img src="https://github.com/ec500-software-engineering/case-study-xiangl18/blob/master/docs/diagram.png" width="70%"/></div>  
 
 d.	How are separation of concerns and information hiding handled?  
 e.	What architectural patterns are used?    
 For flutter, there are mainly two architectural patterns: BloC and MVP.  
 For the BloC:  
-<div align="center"><img src="./docs/BloC.png"/></div>  
+<div align="center"><img src="https://github.com/ec500-software-engineering/case-study-xiangl18/blob/master/docs/BloC.png"/></div>  
 The idea behind it is to have separated components (BloC components) containing only the business logic that is meant to be easily shared between different Dart apps.  
 
 For the MVP:  
-<div align="center"><img src="./docs/MVP.png" width="50%"/></div>  
+<div align="center"><img src="https://github.com/ec500-software-engineering/case-study-xiangl18/blob/master/docs/MVP.png" width="50%"/></div>  
 
 * The model is an interface defining the data to be displayed or otherwise acted upon in the user interface.
 * The view is a passive interface that displays data (the model) and routes user commands (events) to the presenter to act upon that data.
